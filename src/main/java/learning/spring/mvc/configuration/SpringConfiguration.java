@@ -11,7 +11,7 @@ import org.springframework.web.servlet.view.JstlView;
 
 @Configuration
 @EnableWebMvc
-@ComponentScan(basePackages = "springweb.controller")
+@ComponentScan(basePackages = "learning.spring.mvc")
 public class SpringConfiguration implements WebMvcConfigurer {
 
 	@Bean
